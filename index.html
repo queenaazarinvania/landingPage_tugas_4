@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vanTravels | Plan Your Next Vacation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body { font-family: 'Poppins', sans-serif; }
+
+        /* Sticky Navbar Styling */
+        .nav-active {
+            background-color: white !important;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 0.75rem 2.5rem !important;
+            color: #1a365d !important;
+        }
+
+        /* Hero Image - Berdasarkan gambar 1 & 11 */
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Wave Footer Effect */
+        .wave-bg {
+            background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg"><path fill="%230099ff" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,192C384,171,480,117,576,122.7C672,128,768,192,864,202.7C960,213,1056,171,1152,144C1248,117,1344,107,1392,101.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            height: 150px;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 p-6 px-10 flex justify-between items-center transition-all duration-300 text-white">
+        <div class="flex items-center gap-2 text-2xl font-bold tracking-tight italic">
+            <i class="fas fa-paper-plane text-blue-400"></i> vanTravels
+        </div>
+        <div class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest">
+            <a href="#home" class="hover:text-blue-400 transition">Home</a>
+            <a href="#about" class="hover:text-blue-400 transition">About Us</a>
+            <a href="#gallery" class="hover:text-blue-400 transition">Destinations</a>
+            <a href="#testimonials" class="hover:text-blue-400 transition">Vibe</a>
+            <a href="#footer" class="hover:text-blue-400 transition">Contact</a>
+        </div>
+        <button class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-bold shadow-md transition text-sm">BOOK NOW</button>
+    </nav>
+
+    <section id="home" class="hero-section h-screen flex flex-col items-center justify-center text-center px-4 text-white">
+        <h1 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">Let's Plan Your Next Vacation!</h1>
+        <p class="text-lg md:text-xl italic max-w-2xl mb-10 opacity-90 leading-relaxed">
+            "We must be willing to let go of the life we have planned, so as to have the life that is waiting for us." <br>
+            <span class="font-bold not-italic">— E.M. FORSTER</span>
+        </p>
+        <a href="#gallery" class="bg-orange-500 hover:bg-orange-600 text-white px-10 py-4 rounded-full font-bold text-lg shadow-xl transition transform hover:scale-105">
+            Cek Koleksi Destinasi
+        </a>
+    </section>
+
+    <section id="about" class="py-24 px-10 max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+        <div>
+            <h2 class="text-3xl font-bold text-blue-900 mb-6">Your Luxury Vacation Starts Here</h2>
+            <p class="text-gray-500 leading-relaxed mb-6">vanTravels memberikan layanan perencanaan liburan terbaik untuk destinasi impian Anda. Dari pantai tropis di Maldives hingga kemegahan arsitektur di Dubai, kami memastikan setiap momen perjalanan Anda direncanakan dengan sempurna.</p>
+            <div class="space-y-4">
+                <div class="flex items-center gap-3 text-blue-800 font-semibold"><i class="fas fa-check-circle"></i> Hotel Bintang 5 Eksklusif</div>
+                <div class="flex items-center gap-3 text-blue-800 font-semibold"><i class="fas fa-check-circle"></i> Pemandu Wisata Lokal Berpengalaman</div>
+                <div class="flex items-center gap-3 text-blue-800 font-semibold"><i class="fas fa-check-circle"></i> Transportasi Private Premium</div>
+            </div>
+        </div>
+        <div class="relative">
+            <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=80" alt="Resort" class="rounded-3xl shadow-2xl">
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-gray-50">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-2 uppercase tracking-tighter">Choose your Perfect Vacation</h2>
+            <div class="h-1 w-24 bg-orange-400 mx-auto rounded"></div>
+        </div>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-orange-400 hover:scale-105 transition">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=400&q=80" class="w-full h-56 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-1">Dubai</h3>
+                    <p class="text-gray-500 text-sm">Mulai Rp 15.000.000</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-orange-400 hover:scale-105 transition">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=400&q=80" class="w-full h-56 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-1">Maldives</h3>
+                    <p class="text-gray-500 text-sm">Mulai Rp 25.000.000</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-orange-400 hover:scale-105 transition">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=400&q=80" class="w-full h-56 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-xl mb-1">Rome, Italy</h3>
+                    <p class="text-gray-500 text-sm">Mulai Rp 18.000.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center text-blue-900 mb-16">Testimonials</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+            <div class="bg-white p-8 rounded-2xl shadow-md border-l-8 border-blue-500 italic">
+                <p class="text-gray-600 mb-4">"Pengalaman luar biasa! HorizonTravels membantu kami mendapatkan resort terbaik di Maldives dengan harga yang kompetitif."</p>
+                <div class="font-bold not-italic text-blue-900">— Queen Angel</div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border-l-8 border-blue-500 italic">
+                <p class="text-gray-600 mb-4">"Layanannya sangat profesional. Kami tidak perlu pusing memikirkan akomodasi karena semuanya sudah disiapkan."</p>
+                <div class="font-bold not-italic text-blue-900">— Adrian Robert</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="wave-bg"></div>
+    <footer id="footer" class="bg-[#0099ff] text-white pt-10 pb-16">
+        <div class="max-w-6xl mx-auto px-10 grid md:grid-cols-3 gap-12 text-sm">
+            <div>
+                <h3 class="text-2xl font-bold mb-6 italic">HorizonTravels</h3>
+                <p class="opacity-80 leading-relaxed italic">"Kasih sayang di setiap perjalanan, kenyamanan di setiap destinasi."</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest">Informasi Kontak</h4>
+                <p class="mb-2"><i class="fas fa-map-marker-alt mr-2"></i> Jl. Wisata No. 123, Jawa Barat</p>
+                <p class="mb-2"><i class="fas fa-phone mr-2"></i> +62 812-3456-7890</p>
+                <p><i class="fas fa-envelope mr-2"></i> info@vantref</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest">Follow Us</h4>
+                <div class="flex gap-6 text-2xl">
+                    <a href="#" class="hover:text-orange-400 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-orange-400 transition"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="hover:text-orange-400 transition"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-16 text-[10px] opacity-60 uppercase tracking-[0.5em]">
+            © 2026 vanTravels - School Project SMK
+        </div>
+    </footer>
+
+    <script>
+        // Logic Navbar Scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-active');
+                nav.classList.remove('text-white');
+            } else {
+                nav.classList.remove('nav-active');
+                nav.classList.add('text-white');
+            }
+        });
+    </script>
+</body>
+</html>
